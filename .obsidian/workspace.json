@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bun/Install bun inside your project not global.md",
+                "file": "Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Install bun inside your project not global"
+              "title": "Untitled"
             }
           },
           {
@@ -100,8 +100,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -223,6 +222,10 @@
   },
   "active": "fc3e2b4ac3045181",
   "lastOpenFiles": [
+    "postgres not working/Untitled.md",
+    "Attachments/Pasted image 20261210143023.png",
+    "Bun/Install bun inside your project not global.md",
+    "postgres not working",
     "Pc Format/Account.md",
     "Activation.md",
     "Windows Activation/Activate Windows.md",
@@ -239,7 +242,6 @@
     "Deployment/Deployment.md",
     "Deployment/Deployment No Database Change.md",
     "Deployment_1/Untitled.md",
-    "Bun/Install bun inside your project not global.md",
     "Git/git.md",
     "Bun/ECPIS.md",
     "Activation",
@@ -254,12 +256,9 @@
     "tryLangKUngMagSave",
     "Reset/Try",
     "LRA DATABASE/Meeting.md",
-    "LRA DATABASE/LRA deleted Message.md",
-    "Ai Luna Model/command.md",
     "Ai Luna Model",
     "ML",
     "Windows Activation",
-    "Bun",
     "Attachments/Pasted image 20260116144417.png",
     "Attachments/Pasted image 20250918100318.png",
     "Attachments/Pasted image 20260105161909.png",
@@ -268,7 +267,6 @@
     "Attachments/Pasted image 20250116225906.png",
     "Attachments/Pasted image 20250116225659.png",
     "Attachments/Pasted image 20250116225648.png",
-    "Attachments/Pasted image 20250116225633.png",
     "Untitled.canvas"
   ]
 }
