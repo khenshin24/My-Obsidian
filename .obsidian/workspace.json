@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LOV.md",
+                "file": "Pc Format/Account.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LOV"
+              "title": "Account"
             }
           }
         ],
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "nbiacc",
+                "query": "acc",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -236,10 +236,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "94edce00b3782d45",
+  "active": "4f2ee6ea0373c29f",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261213214001.png",
     "LOV.md",
+    "Attachments/Pasted image 20261213214001.png",
     "Untitled.md",
     "postgres not working/Untitled.md",
     "Attachments/Pasted image 20261210143023.png",
@@ -283,7 +283,6 @@
     "Attachments/Pasted image 20250116230113.png",
     "Attachments/Pasted image 20250116225906.png",
     "Attachments/Pasted image 20250116225659.png",
-    "Attachments/Pasted image 20250116225648.png",
     "Untitled.canvas"
   ]
 }
