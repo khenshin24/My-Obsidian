@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "nbi",
+                "query": "nbiacc",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -115,7 +115,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -235,7 +236,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4f2ee6ea0373c29f",
+  "active": "94edce00b3782d45",
   "lastOpenFiles": [
     "Attachments/Pasted image 20261213214001.png",
     "LOV.md",
